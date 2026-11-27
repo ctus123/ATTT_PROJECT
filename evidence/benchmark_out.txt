@@ -1,0 +1,33 @@
+10 timing runs and 10 separate memory runs. 1 KB = 1024 bytes.
+Peak memory is the highest amount of Python memory traced by tracemalloc.
+DH measurements cover both parties. Schnorr KeyGen runs for each message size.
+
+Algorithm / Operation      Input Size      Mean (ms)  Peak Mem. (KB)    Status
+------------------------------------------------------------------------------
+SHA-256 Hash (vector)         3 Bytes          0.131           3.782      Pass
+DH KeyGen                      64 bit         23.830           0.493      Pass
+DH Shared Secret               64 bit          0.192           0.309      Pass
+SHA-256 Hash                 64 Bytes          1.191           4.187      Pass
+AES-128 Encrypt              64 Bytes         14.311           3.395      Pass
+AES-128 Decrypt              64 Bytes         11.717           3.395      Pass
+Schnorr KeyGen               64 Bytes       1800.695           0.820      Pass
+Schnorr Sign                 64 Bytes          0.417           4.747      Pass
+Schnorr Verify               64 Bytes          0.838           4.685      Pass
+SHA-256 Hash                     1 KB          2.011           5.601      Pass
+AES-128 Encrypt                  1 KB         41.771          11.912      Pass
+AES-128 Decrypt                  1 KB         46.012          10.864      Pass
+Schnorr KeyGen                   1 KB        789.342           0.820      Pass
+Schnorr Sign                     1 KB          2.376           6.849      Pass
+Schnorr Verify                   1 KB          3.929           6.786      Pass
+SHA-256 Hash                    10 KB         31.376          20.292      Pass
+AES-128 Encrypt                 10 KB        621.758         107.131      Pass
+AES-128 Decrypt                 10 KB        368.301          97.083      Pass
+Schnorr KeyGen                  10 KB        719.540           0.820      Pass
+Schnorr Sign                    10 KB         24.727          30.540      Pass
+Schnorr Verify                  10 KB         21.154          30.478      Pass
+SHA-256 Hash                    50 KB        102.870         100.292      Pass
+AES-128 Encrypt                 50 KB       1595.777         529.756      Pass
+AES-128 Decrypt                 50 KB       1698.089         479.708      Pass
+Schnorr KeyGen                  50 KB        933.110           0.820      Pass
+Schnorr Sign                    50 KB         96.793         150.540      Pass
+Schnorr Verify                  50 KB        105.827         150.478      Pass
