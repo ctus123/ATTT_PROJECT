@@ -1,1 +1,15 @@
+Information Security | Project Submission
+
+Project repository
 https://github.com/ctus123/ATTT_PROJECT
+
+Nguyễn Cẩm Tú · Student ID 066306015581
+Class 012012303303 · Instructor Trần Thế Vinh
+
+Study and Implementation of Modern Cryptographic Techniques
+from First Principles
+
+The repository contains the final report (report/), the Python
+implementations and benchmark script (src/), and the execution
+images and benchmark results (evidence/). See README.md for
+instructions on running the programs.
